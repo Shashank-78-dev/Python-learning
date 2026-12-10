@@ -38,4 +38,7 @@ def calculator():
 
 if __name__ == "__main__":
     calculator()
- .
+def square(number):
+    return number * number
+
+print("Square of 5:", square(5))
